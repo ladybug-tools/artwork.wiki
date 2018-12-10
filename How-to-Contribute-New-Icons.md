@@ -21,17 +21,13 @@ Each artboard is labeled with a custom name that helps identify it once it is ex
 
 Artboard names should be all lower case with no spaces or special characters.  This artboard name will eventually be used to give your new icon a place in the [great pantheon of Ladybug Tools emojis](https://www.ladybug.tools/artwork/emoji_webpage/ladybug-emoji.html).  So choose your name wisely and keep it succinct.
 
-Once your artboard is all set up, past your vector graphic onto the artboard and save the PDF file.
+Once your artboard is all set up, paste your vector graphic onto the artboard and save the PDF file.
 
 
 ### Step 3 - Export a PNG Graphic of Your Icon
 
-While you will find that many different formats of the icons exist on this repository, we at least recommend you export a typical `.png` graphic to the `png` subfolder next to the PDF that you have edited before sending your pull request.
+While you will find that many different formats of the icons exist on this repository, we at least recommend you export a typical `.png` graphic to the `png` subfolder next to the PDF that you have edited before sending your pull request.  To do this, go to **File > Export** and select to export the graphic as a PNG.  Check 'Use Artboards' to ensure that your icon image is exported with the correct proportions.
 
-To do this, go to **File > Export** and select to export the graphic as a PNG.  Check 'Use Artboards' to ensure that your icon image is exported with the correct proportions.
-
-To stop Illustrator from exporting all of the icons and artboards in the PDF file, choose the 'Range' option at the bottom of the dialog and just select the last artboard.
-
-Finally, to avoid having the file name in the name of your exported PNG, set the file name in the dialog to _.  This underscore can be easily removed in the resulting exported file and, in cases where you are batch exporting several icons, you can use the [strip_out_underscores.py]() script to strip out all underscores from the file names.
+To stop Illustrator from exporting all of the icons and artboards in the PDF file, choose the 'Range' option at the bottom of the dialog and just select the last artboard.  Finally, to avoid having the file name in the name of your exported PNG, set the file name in the dialog to _.  This underscore can be easily removed in the resulting exported file and, in cases where you are batch exporting several icons, you can use the [strip_out_underscores.py](https://github.com/ladybug-tools/artwork/blob/master/scripts/strip_out_underscores.py) script to strip out all underscores from the file names.
 
 Send your resulting changes to the PDF and PNG in a pull request. And that's it! 
