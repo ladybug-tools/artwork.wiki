@@ -26,7 +26,9 @@ Once your artboard is all set up, paste your vector graphic onto the artboard an
 ### Step 3 - Export a PNG Graphic of Your Icon
 
 While you will find that many different formats of the icons exist on this repository, we at least recommend you export a typical `.png` graphic to the `png` subfolder next to the PDF that you have edited before sending your pull request.  To do this, go to **File > Export** and select to export the graphic as a PNG.  Check 'Use Artboards' to ensure that your icon image is exported with the correct proportions.
+![Export Artboard](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/3_export_png.gif)
 
 To stop Illustrator from exporting all of the icons and artboards in the PDF file, choose the 'Range' option at the bottom of the dialog and just select the last artboard.  Finally, to avoid having the file name in the name of your exported PNG, set the file name in the dialog to _.  This underscore can be easily removed in the resulting exported file and, in cases where you are batch exporting several icons, you can use the [strip_out_underscores.py](https://github.com/ladybug-tools/artwork/blob/master/scripts/strip_out_underscores.py) script to strip out all underscores from the file names.
+![Select Artboard](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/4_select_artboard.gif)
 
 Send your resulting changes to the PDF and PNG in a pull request. And that's it! 
