@@ -14,7 +14,7 @@ Different PDF files are used for different types of contribution:
 ### Step 2 - Adding Your Vector Graphic to the PDF File
 
 Once you have found the correct PDF file, you have to add your new vector graphic to it.  You will notice that each icon exists on its own artboard in Illustrator and each artboard is 1.5" x 1.5". So, before adding your icon, be sure to make a new artboard using the artboard tool like so:
-![Create A New Artboard](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/0_new_artboard.gif)
+![Create A New Artboard](https://user-images.githubusercontent.com/5567574/49765832-984e4280-fca1-11e8-8e90-e5193a45904f.gif)
 
 Each artboard is labeled with a custom name that helps identify it once it is exported from the PDF.  So, for your new icon, you must rename the artboard to reflect your new component using the artboard menu like so:
 ![Rename Artboard](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/1_rename_artboard.gif)
