@@ -17,12 +17,11 @@ Once you have found the correct PDF file, you have to add your new vector graphi
 ![Create A New Artboard](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/0_new_artboard.gif)
 
 Each artboard is labeled with a custom name that helps identify it once it is exported from the PDF.  So, for your new icon, you must rename the artboard to reflect your new component using the artboard menu like so:
-
-
+![Rename Artboard](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/1_rename_artboard.gif)
 Artboard names should be all lower case with no spaces or special characters.  This artboard name will eventually be used to give your new icon a place in the [great pantheon of Ladybug Tools emojis](https://www.ladybug.tools/artwork/emoji_webpage/ladybug-emoji.html).  So choose your name wisely and keep it succinct.
 
 Once your artboard is all set up, paste your vector graphic onto the artboard and save the PDF file.
-
+![Paste Icon](https://github.com/ladybug-tools/artwork/raw/master/docs/icon_contribution/2_paste_icon.gif)
 
 ### Step 3 - Export a PNG Graphic of Your Icon
 
