@@ -10,7 +10,7 @@ All Ladybug Tools icons are fundamentally vector graphics and live within vector
 
 Accordingly, in order to directly contribute an icon to this repository you must have a copy of [Adobe Illustrator](https://www.adobe.com/products/illustrator/free-trial-download.html) and open the correct PDF file on this repository in Illustrator.  If you do not have a copy of Adobe Illustrator but you have your icons in a vector format, [open an issue on this repository](https://github.com/ladybug-tools/artwork/issues/new) and we can discuss the best way to integrate your work.
 
-Different PDF file are used for different types of contribution:
+Different PDF files are used for different types of contribution:
 * [This PDF is used for all new insect logos](https://github.com/ladybug-tools/artwork/blob/master/icons_bugs/all_bugs.pdf)
 * [This PDF is used for all new Ladybug component icons](https://github.com/ladybug-tools/artwork/blob/master/icons_components/ladybug/Ladybug.pdf)
 * [This PDF is used for all new Honeybee component icons](https://github.com/ladybug-tools/artwork/blob/master/icons_components/honeybee/Honeybee.pdf)
